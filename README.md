@@ -89,6 +89,7 @@ SoloStudio 收錄 56 個可直接閱讀的 Agent Skills，協助自媒體創作�
 | [Agent Skills Specification](https://github.com/agentskills/agentskills) | Skills 格式規格與文件。 |
 | [agency-agents](https://github.com/msitarzewski/agency-agents) | 參考如何按角色、流程和交付物設計 Agent。 |
 | [prompts.chat](https://github.com/f/prompts.chat) | 參考社群如何整理和分享提示詞；採用內容前確認來源和授權。 |
+| [Maestro Video Skill](https://github.com/AceDataCloud/Skills/tree/main/skills/maestro-video) | 把已確認的口播大綱與授權素材做成旁白、字幕影片草稿，記錄原始任務供後續修改。適用 Claude Code、Codex，需 Ace Data Cloud API 憑證，按用量計費。Skill 採 Apache-2.0。 |
 
 ### 內容製作工具
 
